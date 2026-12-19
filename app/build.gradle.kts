@@ -54,4 +54,7 @@ dependencies {
 
     //Splash Screen Lib
     implementation(libs.androidx.core.core.splash)
+
+    //Viewmodel lib
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
 }
